@@ -19,10 +19,10 @@ Physics graduate building software focused on systems, infrastructure, and autom
 - TerraFirmaGreg: Contributed bug fixes and feature enhancements in the [core mod](https://github.com/TerraFirmaGreg-Team/Core-Modern) and the [modpack](https://github.com/TerraFirmaGreg-Team/Modpack-Modern).
 
 ## Currently
-- Studying for the CCNA
+- Practicing DSA problems
 - Expanding my Proxmox homelab
 - Contributing to open source projects
-- Learning more about systems programming
+- Learning more about computer graphics (OpenGL)
 
 ## About
 Outside of software, I enjoy game development, homelab projects, and RPGs.
