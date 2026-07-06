@@ -16,7 +16,7 @@ Physics graduate building software focused on systems, infrastructure, and autom
 [**King of the Road**](https://oksoft.itch.io/kotr2025) *(GMTK Game Jam 2025)*: A 48-hour game jam project that became one of the **130 most-played games** out of **9,545 entries**. Built with: Godot · GDScript
 
 ## Open Source Contributions
-- TerraFirmaGreg: Contributed bug fixes and feature enhancements in the [core mod](https://github.com/TerraFirmaGreg-Team/Core-Modern) and the [modpack](https://github.com/TerraFirmaGreg-Team/Modpack-Modern).
+- TerraFirmaGreg: Contributed bug fixes and feature enhancements in the [core mod](https://github.com/TerraFirmaGreg-Team/Core-Modern), [modpack](https://github.com/TerraFirmaGreg-Team/Modpack-Modern), and [tools](https://github.com/TerraFirmaGreg-Team/Tools-Modern).
 
 ## Currently
 - Practicing DSA problems
