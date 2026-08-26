@@ -5,7 +5,7 @@ Physics graduate building software focused on systems, infrastructure, and autom
 **Interests:**  Backend · Development · Systems Programming · Linux & Infrastructure · Distributed Systems · Automation
 
 ## Featured Projects
-[**CareerLens**](https://github.com/hollow-earth/careerlens): Local-first AI job-search tool that scores postings 0–100 against your resume and tells you what's worth applying to.
+[**CareerLens**](https://github.com/hollow-earth/careerlens): Local-first AI job-search tool that scores postings 0–100 against your resume and tells you what's worth applying to. Built with: Python · SQLite · Ollama
 
 [**Home Lab & NAS**](https://github.com/hollow-earth/home-lab): Self-hosted infrastructure built with Proxmox, Docker, LXC, WireGuard, and ZFS. Built with: Linux · Proxmox · Docker · ZFS · WireGuard
 
@@ -24,7 +24,7 @@ Physics graduate building software focused on systems, infrastructure, and autom
 - Practicing DSA problems
 - Expanding my Proxmox homelab
 - Contributing to open source projects
-- Learning more about computer graphics (OpenGL)
+- Working on CareerLens
 
 ## About
 Outside of software, I enjoy game development, homelab projects, and RPGs.
