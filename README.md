@@ -7,7 +7,7 @@ Physics graduate building software focused on systems, infrastructure, and autom
 ## Featured Projects
 [**CareerLens**](https://github.com/hollow-earth/careerlens): Local-first AI job-search tool that scores postings 0–100 against your resume and tells you what's worth applying to. Built with: Python · SQLite · Ollama
 
-[**Home Lab & NAS**](https://github.com/hollow-earth/home-lab): Self-hosted infrastructure built with Proxmox, Docker, LXC, WireGuard, and ZFS. Built with: Linux · Proxmox · Docker · ZFS · WireGuard
+[**Home Lab & NAS**](https://github.com/hollow-earth/home-lab): Self-hosted infrastructure built with ~~Proxmox~~ Openmediavault, Docker, ~~LXC~~, WireGuard, and ZFS. Built with: Linux · ~~Proxmox~~ Openmediavault · Docker · ZFS · WireGuard
 
 [**Scandium**](https://github.com/hollow-earth/scandium): Exploring low-level graphics programming by building, documenting, and extending a Vulkan-based rendering engine. Built with: C++ · Vulkan
 
@@ -22,7 +22,7 @@ Physics graduate building software focused on systems, infrastructure, and autom
 
 ## Currently
 - Practicing DSA problems
-- Expanding my Proxmox homelab
+- Expanding my OMV homelab
 - Contributing to open source projects
 - Working on CareerLens
 
