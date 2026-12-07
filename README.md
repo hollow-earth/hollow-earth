@@ -21,10 +21,8 @@ Physics graduate building software focused on systems, infrastructure, and autom
 - TerraFirmaGreg: Contributed bug fixes and feature enhancements in the [core mod](https://github.com/TerraFirmaGreg-Team/Core-Modern), [modpack](https://github.com/TerraFirmaGreg-Team/Modpack-Modern), and [tools](https://github.com/TerraFirmaGreg-Team/Tools-Modern).
 
 ## Currently
-- Practicing DSA problems
+- Studying computer engineering, focusing on aerospace applications
 - Expanding my OMV homelab
-- Contributing to open source projects
-- Working on CareerLens
 
 ## About
 Outside of software, I enjoy game development, homelab projects, and RPGs.
