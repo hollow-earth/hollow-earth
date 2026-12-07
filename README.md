@@ -1,8 +1,8 @@
 # Hi, I'm Sam 👋
 
-Physics graduate building software focused on systems, infrastructure, and automation.
+Computer engineering student building software focused on embedded systems, infrastructure, and automation.
 
-**Interests:**  Backend · Development · Systems Programming · Linux & Infrastructure · Distributed Systems · Automation
+**Interests:**  Aerospace · Linux & Infrastructure · Embedded Systems · Avionics
 
 ## Featured Projects
 [**CareerLens**](https://github.com/hollow-earth/careerlens): Local-first AI job-search tool that scores postings 0–100 against your resume and tells you what's worth applying to. Built with: Python · SQLite · Ollama
